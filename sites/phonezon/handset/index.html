@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050104">
+<title>FLIP.EXE • Tokyo, 02:17 AM</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Ctext x='0' y='40' font-size='46' fill='%23ff3695'%3E%E2%99%A5%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="look.css">
+</head>
+<body>
+<main id="stage" aria-label="FLIP.EXE, a flip phone mystery. Tap the phone or use Enter to open, arrows to choose, Enter to select, Escape to go back.">
+<canvas id="scene" aria-label="Rotating flip phone. Click a button or tap the display."></canvas>
+<canvas id="finish" aria-hidden="true"></canvas>
+<canvas id="hud" aria-hidden="true"></canvas>
+<button id="audio" title="Toggle sound (M)" aria-label="Toggle sound" aria-pressed="true"></button>
+<button id="full" title="Fullscreen (F)" aria-label="Fullscreen"></button>
+<button id="flip" aria-label="Open phone"><strong>CLICK TO FLIP</strong></button>
+<button id="orbit" title="Center phone" aria-label="Center phone"></button>
+<div id="toast" role="status"></div><div id="reader" aria-live="polite"></div>
+</main><img hidden id="poster0" src="../assets/closed.webp" alt=""><img hidden id="poster1" src="../assets/open.webp" alt="">
+<script>let shopping=true;</script><script src="three.min.js"></script><script src="device.js"></script><script src="game.js"></script><script src="layout.js"></script><script src="input.js"></script>
+</body></html>

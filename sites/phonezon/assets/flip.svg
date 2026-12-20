@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 150">
+ <defs>
+  <linearGradient id="chrome" x1="0" x2=".04" y1="0" y2="1">
+   <stop stop-color="#37323e"/><stop offset=".054" stop-color="#a9a5b4"/><stop offset=".145" stop-color="#faf9ff"/><stop offset=".235" stop-color="#fff"/>
+   <stop offset=".38" stop-color="#bcbac8"/><stop offset=".46" stop-color="#716d7c"/><stop offset=".485" stop-color="#f5edf5"/><stop offset=".5" stop-color="#16101d"/><stop offset=".55" stop-color="#30263a"/><stop offset=".67" stop-color="#807584"/><stop offset=".79" stop-color="#dfcfd8"/><stop offset=".881" stop-color="#fff"/><stop offset=".97" stop-color="#7c7687"/><stop offset="1" stop-color="#191923"/>
+  </linearGradient>
+  <linearGradient id="pink" x1="0" x2=".04" y1="0" y2="1">
+   <stop stop-color="#95003c"/><stop offset=".054" stop-color="#ff65a7"/><stop offset=".149" stop-color="#ffe2f8"/><stop offset=".215" stop-color="#fff3ff"/><stop offset=".32" stop-color="#ff9ed2"/><stop offset=".46" stop-color="#ff378f"/><stop offset=".48" stop-color="#ff85c9"/><stop offset=".493" stop-color="#95002c"/><stop offset=".55" stop-color="#cd0046"/><stop offset=".69" stop-color="#fa1169"/><stop offset=".78" stop-color="#ff60ac"/><stop offset=".88" stop-color="#ffbbdd"/><stop offset=".974" stop-color="#ff579c"/><stop offset="1" stop-color="#e80054"/>
+  </linearGradient>
+  <linearGradient id="edge" x2=".2" y2="1">
+   <stop stop-color="#767486"/><stop offset=".22" stop-color="#f0f4ff"/><stop offset=".42" stop-color="#76707e"/><stop offset=".62" stop-color="#000"/><stop offset=".81" stop-color="#ece9f4"/><stop offset="1" stop-color="#787580"/>
+  </linearGradient>
+  <linearGradient id="edge2" x2=".15" y2="1">
+   <stop stop-color="#ff82c1"/><stop offset=".19" stop-color="#ffe5ff"/><stop offset=".44" stop-color="#e31068"/><stop offset=".60" stop-color="#900034"/><stop offset=".83" stop-color="#ff6eba"/><stop offset="1" stop-color="#a80035"/>
+  </linearGradient>
+  <path id="flip" fill-rule="evenodd" d="M1 102V14Q1 1 15 1H87L83 22H31V43H81L77 63H31V102Z M92 1H122V80H173L169 102H92Z M178 1H208V102H178Z M218 102V1H286Q310 1 310 22V50Q310 70 286 70H248V102Z M248 22V49H273Q280 49 280 43V28Q280 22 273 22Z M287 102V78H313V102Z"/>
+  <path id="exe" d="M323 1H405L401 22H353V41H400V61H353V81H405L400 102H323Z M402 102L443 50L409 1H445L463 30L485 1H519L481 50L518 102H481L461 72L437 102Z M523 1H607L603 22H553V41H601V61H553V81H606L602 102H523Z"/>
+  <radialGradient id="glow"><stop stop-color="#fff"/><stop offset=".3" stop-color="#fff5fc" stop-opacity=".8"/><stop offset="1" stop-color="#ffa0da" stop-opacity="0"/></radialGradient>
+  <g id="bling"><circle r="29" fill="url(#glow)"/><path fill="#fff" d="M0 -42Q2 -2 39 0Q2 2 0 42Q-2 2 -39 0Q-2 -2 0 -42"/><path d="M-13 -13L13 13M-13 13L13 -13" stroke="white" stroke-width="1.2"/></g>
+ </defs>
+ <g transform="translate(32,22) skewX(-15)" stroke-linejoin="round">
+  <use xlink:href="#flip" fill="#170e20" stroke="#161120" stroke-width="4" y="4"/>
+  <use xlink:href="#exe" fill="#8b003c" stroke="#a50049" stroke-width="4" y="4"/>
+  <use xlink:href="#flip" fill="url(#chrome)" stroke="url(#edge)" stroke-width="5"/>
+  <use xlink:href="#exe" fill="url(#pink)" stroke="url(#edge2)" stroke-width="5"/>
+  <use xlink:href="#flip" fill="url(#chrome)" stroke="white" stroke-width="1.4"/>
+  <use xlink:href="#exe" fill="url(#pink)" stroke="#ffd8f3" stroke-width="1.4"/>
+ </g>
+ <use xlink:href="#bling" transform="translate(105 26) scale(.69)"/><use xlink:href="#bling" transform="translate(550 27) scale(.93)"/>
+ <use xlink:href="#bling" transform="translate(325 108) scale(.55)"/>
+</svg>

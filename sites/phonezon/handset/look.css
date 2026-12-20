@@ -1,0 +1,22 @@
+@font-face{font-family:Handset;src:url(type.ttf)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+:root{background:#000;color:#ffe4f2;font-family:'Courier New',monospace}
+body,main,canvas{margin:0;position:fixed;inset:0;width:100%;height:100%;overflow:hidden;touch-action:none}
+main{background:#000}
+#scene{cursor:pointer;opacity:0;background:radial-gradient(ellipse 38% 66% at 51% 53%,#520220 0%,#300215 24%,#170109 47%,#060003 73%,#000 100%)}
+#finish,#hud{pointer-events:none}
+button{cursor:pointer;position:absolute;transform:translate(-50%,-50%);background:transparent;border:none;padding:0;color:transparent;visibility:hidden;border-radius:9px}
+.loaded button{visibility:visible}
+button:focus-visible{outline:2px solid #ff83c7;outline-offset:1px}
+#flip:active{background:radial-gradient(closest-side,#ff8ac42b,transparent)}
+strong,#reader{position:absolute;width:1px;height:1px;clip-path:inset(100%);overflow:hidden}
+#toast{position:absolute;left:50%;top:12%;translate:-50% 0;opacity:0;pointer-events:none;background:#170511e8;border:1px solid #c96b98;border-radius:6px;padding:8px 14px;color:#fff;box-shadow:0 0 18px #ef2b7040;font:22px Handset,monospace;transition:opacity .2s;white-space:nowrap}
+#toast.show{opacity:1}
+#stage:not(.loaded)::after{content:'✦';position:fixed;inset:0;display:grid;place-items:center;color:#ffe9fb;font-size:44px;text-shadow:0 0 26px #ff007b}
+#hud{mix-blend-mode:screen;filter:contrast(1.25) brightness(.931)}
+
+html:root{color-scheme:dark}
+html:root,main,#scene{background:transparent}
+#stage button,#hud{display:none}
+body:not(.playing),body:not(.playing) main,body:not(.playing) canvas{touch-action:pan-y}
+#stage:not(.loaded)::after{display:none}
