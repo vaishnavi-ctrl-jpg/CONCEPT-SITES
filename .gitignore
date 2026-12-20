@@ -1,0 +1,13 @@
+# Generated builds and dependency caches
+dist/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Local settings and operating system files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
