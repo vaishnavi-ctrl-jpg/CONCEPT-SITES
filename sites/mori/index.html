@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff1d9">
+  <meta name="description" content="Explore Mori, a concept matcha bar in Pune. Follow Uji tea from leaf to latte, spin your drink and build a sample pickup order.">
+  <title>mori — Matcha, slowly.</title>
+  <link rel="icon" href="assets/whisker.webp">
+  <link rel="preload" href="assets/cafe.webp" as="image">
+  <link rel="preload" href="assets/dmsans700.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/three.min.js"></script>
+  <script defer src="glass.js"></script>
+  <script defer src="mori.js"></script>
+  <script defer src="order.js"></script>
+</head>
+<body id="top">
+<svg width="0" height="0" aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <filter id="ink" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -1.64 0 0 1.38 0"/></filter>
+  <filter id="isolate" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -6 -1.7 0 7.48 0"/></filter>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="tote" viewBox="0 0 32 34"><path d="M5 10h22l2 19q0 2-2 2H5q-2 0-2-2ZM10 13V8a6 6 0 1 1 12 0v5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="rays" viewBox="0 0 52 39"><path d="M9 16 3 4m23 11 4-12m7 24 10-5"/></symbol>
+  <clipPath clipPathUnits="objectBoundingBox" id="rip"><path id="torn"/></clipPath>
+  <clipPath clipPathUnits="objectBoundingBox" id="sideRip"><path id="sideTorn"/></clipPath>
+ </defs>
+</svg>
+<header>
+ <a class="brand" href="#top" aria-label="Mori home"><img src="assets/logo.webp" alt="mori"></a>
+ <nav id="nav" aria-label="Main">
+   <a href="#menu">Menu</a><a href="#matcha">Our matcha</a><a href="#visit">Find us</a>
+ </nav>
+ <div class="actions">
+  <button id="bagButton" aria-label="Bag, 0 items"><svg><use href="#tote"/></svg><span id="count">(0)</span></button>
+  <a class="pill" href="#menu">Order ahead <svg class="up"><use href="#arrow"/></svg></a>
+  <button id="hamburger" aria-controls="nav" aria-expanded="false" aria-label="Navigation"><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+ <section class="hero" aria-labelledby="title">
+  <h1 id="title" aria-label="Matcha, slowly."><span></span><span></span></h1>
+  <div id="scenes" aria-hidden="true">
+    <img class="scene current" fetchpriority="high" src="assets/cafe.webp" alt="">
+    <img class="scene" src="assets/field.webp" alt="">
+    <img class="scene" src="assets/store.webp" alt="">
+  </div>
+  <div class="intro" aria-live="polite">
+    <p id="message">Stone-ground in Uji.<br>Whisked fresh in Pune.</p>
+    <a class="pill" id="heroLink" href="#menu"><span>See the menu</span><svg><use href="#arrow"/></svg></a>
+  </div>
+  <button class="taste" aria-label="Customize the iced Uji Latte" data-item="0"><svg><use href="#rays"/></svg></button>
+  <button class="buddy" aria-label="Let Mori pick a drink for me" title="Surprise me!"><img src="assets/whisker.webp" alt=""></button>
+  <div class="sceneNav">
+    <button class="round prev" aria-label="Previous slide"><svg><use href="#arrow"/></svg></button>
+    <button class="round next" aria-label="Next slide"><svg><use href="#arrow"/></svg></button>
+  </div>
+ </section>
+
+ <section id="matcha" aria-labelledby="ritualTitle">
+  <div class="pinned">
+   <div class="sequence" data-phase="0">
+    <div class="storyText">
+     <p class="eyebrow">Our matcha <img src="assets/sprout.webp" alt=""></p>
+     <h2 id="ritualTitle"><img src="assets/leaf-to-latte.webp" alt="From leaf to latte."></h2>
+     <div id="steps" aria-label="Matcha preparation">
+       <button aria-pressed="true"><b>1</b>Grind</button>
+       <button aria-pressed="false"><b>2</b>Whisk</button>
+       <button aria-pressed="false"><b>3</b>Pour</button>
+     </div>
+     <p id="storyCopy" aria-live="polite">In Uji, shade-grown tea leaves pass between two granite stones, slowly turning to a fine green powder.</p>
+     <a class="pill" href="#menu">Pick your drink <svg><use href="#arrow"/></svg></a>
+    </div>
+    <div class="showcase">
+     <div class="stage grind"><img src="assets/mill.webp" alt="Stone mill grinding matcha"></div>
+     <div class="stage whisk"><img src="assets/bowl.webp" alt="Bamboo whisk and a ceramic bowl of tea"></div>
+     <div class="stage pour">
+       <img class="splash" src="assets/splash.webp" alt="">
+       <div class="cast"></div>
+       <div class="glass" id="storyGlass">
+         <img class="still" src="assets/uji.webp" alt="Iced Uji latte">
+       </div>
+       <span class="spinHint">drag to spin <svg viewBox="0 0 85 43"><path d="M76 4Q52 42 6 27m10-9L5 27l9 12"/></svg></span>
+       <img class="cube c1" src="assets/ice.webp" alt="">
+       <img class="cube c2" src="assets/ice.webp" alt="">
+     </div>
+     <img class="loose l1" src="assets/tea-leaf.webp" alt="">
+     <img class="loose l2" src="assets/tea-leaf.webp" alt="">
+     <img class="loose l3" src="assets/tea-leaf.webp" alt="">
+     <button class="buddy" aria-label="Let Mori pick a drink for me" title="Surprise me!"><img src="assets/whisker.webp" alt=""></button>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="menu" aria-labelledby="pick">
+  <img class="corner" src="assets/tea-leaf.webp" alt="">
+  <h2 id="pick"><img src="assets/pick.webp" alt="Pick your sip."></h2>
+  <div id="tabs" role="group" aria-label="Menu category">
+   <button aria-pressed="true">Drinks</button><button aria-pressed="false">Bakes</button>
+  </div>
+  <div class="deck" aria-label="Menu carousel">
+   <div id="track"></div>
+   <button class="round prev" aria-label="Previous item"><svg><use href="#arrow"/></svg></button>
+   <button class="round next" aria-label="Next item"><svg><use href="#arrow"/></svg></button>
+  </div>
+  <div class="choose">
+   <p id="choice" aria-live="polite"></p>
+   <button id="customize" class="pill">Make it mine <svg><use href="#arrow"/></svg></button>
+  </div>
+ </section>
+
+ <section id="visit" aria-labelledby="visitTitle">
+  <div class="place"><img loading="lazy" src="assets/store.webp" alt="Sunlit Mori tea bar under the trees"></div>
+  <div class="details">
+    <p class="eyebrow">Find us <img src="assets/sprout.webp" alt=""></p>
+    <h2 id="visitTitle">Stay a<br><em>little.</em></h2>
+    <address>Lane 5, Koregaon Park<br>Pune, Maharashtra</address>
+    <p>Every day · 9 am – 9 pm</p>
+    <a class="pill" href="#menu">Order ahead <svg class="up"><use href="#arrow"/></svg></a>
+    <img class="pal" src="assets/whisker.webp" alt="">
+  </div>
+ </section>
+</main>
+<footer>
+ <a class="brand" href="#top" aria-label="Mori home"><img src="assets/logo.webp" alt="mori"></a>
+ <p>A concept café by Vaishnavi Kamthe. All orders are simulated.</p>
+ <a href="#top">Back to top ↑</a>
+</footer>
+
+<section id="builder" hidden aria-label="Customize your order">
+ <div class="studio">
+   <div class="cloth"></div>
+   <div id="builderGlass" class="glass"><img alt="" class="still"></div>
+   <img class="garnish g1" alt=""><img class="garnish g2" alt="">
+   <img class="garnish g3" src="assets/tea-leaf.webp" alt="">
+   <img class="garnish g4" src="assets/tea-leaf.webp" alt="">
+   <img class="friend" alt="">
+   <span class="spinHint">drag to spin <svg viewBox="0 0 160 26"><path d="M6 13Q80 28 153 12M15 4 4 13l9 10M142 4l12 8-10 10"/></svg></span>
+ </div>
+ <div class="config">
+  <button class="back" id="backMenu"><svg><use href="#arrow"/></svg> Back to menu</button>
+  <h2 id="itemName"></h2>
+  <p id="itemNote"></p>
+  <div id="options"></div>
+  <div class="addRow">
+    <div id="quantity"></div>
+    <button id="addItem" class="pill"><svg><use href="#tote"/></svg><span aria-live="polite"></span></button>
+  </div>
+  <p id="limit" role="alert" hidden>Up to 20 of this combination fit in your bag.</p>
+ </div>
+</section>
+<dialog id="drawer" aria-labelledby="drawerTitle">
+ <div class="drawerHead"><h2 id="drawerTitle" tabindex="-1"></h2><button class="round" data-do="close" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+ <div id="contents"></div><div id="checkout"></div>
+</dialog>
+</body>
+</html>

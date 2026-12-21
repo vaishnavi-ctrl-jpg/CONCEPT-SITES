@@ -3,3 +3,4 @@
 *.webp binary
 *.ttf binary
 sites/phonezon/handset/three.min.js linguist-vendored
+sites/mori/assets/three.min.js linguist-vendored
