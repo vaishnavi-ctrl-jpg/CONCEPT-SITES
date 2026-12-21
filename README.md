@@ -9,6 +9,7 @@ Each project explores a task a customer would come to the site to complete. Sele
 | Preview | Project | What you can try |
 | :--- | :--- | :--- |
 | [<img src="sites/phonezon/preview/desktop.png" width="340" alt="Phonezon storefront with a pink crystal flip phone">](sites/phonezon/) | **[Phonezon](sites/phonezon/)** <br> Consumer electronics | Customize a 3D flip phone, play a mystery on its keypad, and try a sample checkout. |
+| [<img src="sites/cherry-fm/preview/desktop.webp" width="340" alt="Cherry FM café with a pink iced latte and a vinyl record">](sites/cherry-fm/) | **[Cherry FM](sites/cherry-fm/)** <br> Café &amp; records | Play a record, customize a drink, and choose a pickup time. |
 
 ## Explore locally
 

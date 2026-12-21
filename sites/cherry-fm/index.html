@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fa99c2">
+  <title>Cherry FM — Coffee &amp; Records, Pune</title>
+  <meta name="description" content="A record café in Pune. Meet the Cherry Cloud, listen to Cherry FM and build a sample pickup order. A concept by Vaishnavi Kamthe.">
+  <link rel="icon" href="assets/cherries.png">
+  <link rel="preload" href="assets/latte.webp" as="image">
+  <link rel="preload" href="assets/title.webp" as="image">
+  <link rel="preload" href="assets/dmsans800.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="radio.js"></script>
+  <script defer src="shop.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 32 25"><path d="M2 12.5h27m-10-10 10 10-10 10"/></symbol>
+  <symbol id="up" viewBox="0 0 20 20"><path d="M3 17 17 3M4 3h13v13"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path fill="currentColor" d="M5 5v14l11-7Z"/><path d="M19 5v14"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="sound" viewBox="0 0 56 34"><path d="M3 14v6m8-11v16m8-18v20m9-23v26m9-22v18m8-16v14m8-9v5" stroke-linecap="round" stroke-width="4"/></symbol>
+  <symbol id="star" viewBox="0 0 26 32"><path d="M13 1Q13 16 1 16Q13 16 13 31Q13 16 25 16Q13 16 13 1Z"/></symbol>
+  <symbol id="bars" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Zm4 3V6a4 4 0 0 1 8 0v4"/></symbol>
+</svg>
+<a class="skip" href="#menu">Skip to menu</a>
+<header>
+  <a class="brand" aria-label="Cherry FM home" href="#top"><img src="assets/logo.webp" alt="Cherry FM" width="332" height="63"></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#story">Our story</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <div class="tools">
+    <button id="radio" class="radio" data-radio aria-pressed="false" aria-label="Play Cherry FM">
+      <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span id="radioText">Radio off</span>
+    </button>
+    <button class="pill order" id="order"><span>Order now</span><svg><use href="#up"/></svg></button>
+    <button id="hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><svg><use href="#bars"/></svg></button>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="still">
+      <img class="drink" src="assets/latte.webp" width="1586" height="846" alt="The Cherry Cloud, a layered iced latte topped with whipped cream and a cherry, beside a vinyl record." fetchpriority="high">
+      <span class="flare first"></span><span class="flare second"></span>
+      <button type="button" class="disc" data-radio aria-label="Play Cherry FM" title="Play Cherry FM"><span></span></button>
+      <button type="button" class="cloud" data-product="0" aria-label="Customize a Cherry Cloud" title="Customize a Cherry Cloud"></button>
+    </div>
+    <div class="copy">
+      <div class="eyebrow"><img src="assets/vinyl.webp" alt="" width="169" height="130"><span>Coffee &amp; Records</span></div>
+      <h1 id="heroTitle"><img src="assets/title.webp" alt="Coffee on repeat." width="758" height="402" fetchpriority="high"></h1>
+      <p>Specialty coffee, sweet treats and vinyl all day.</p>
+      <a href="#menu" class="pill explore">Explore menu <svg><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <div class="check" aria-hidden="true"></div>
+  <section class="menu section" id="menu">
+    <div class="menu-intro">
+      <div>
+        <div class="label"><svg><use href="#star"/></svg> Side A</div>
+        <h2>On the menu<span>.</span></h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu">
+        <button aria-pressed="true" data-filter="all">All</button>
+        <button aria-pressed="false" data-filter="coffee">Coffee</button>
+        <button aria-pressed="false" data-filter="drinks">More drinks</button>
+        <button aria-pressed="false" data-filter="bakes">Bakery</button>
+      </div>
+    </div>
+    <div class="grid" id="products"></div>
+    <div class="menu-note">Made to order &nbsp; ✦ &nbsp; Prices in INR &nbsp; ✦ &nbsp; Demo pickup</div>
+  </section>
+  <section id="story" class="story">
+    <img class="room" loading="lazy" src="assets/studio.webp" width="1448" height="1086" alt="A red turntable on the Cherry FM counter, surrounded by vinyl, speakers and espresso cups">
+    <div class="about">
+      <div class="label"><svg><use href="#star"/></svg> Side B &nbsp; / &nbsp; Our story</div>
+      <h2>One more<br>record.</h2>
+      <p>Cherry FM started with a stack of secondhand records and a borrowed espresso machine in Pune. We’d put a record on while the coffee brewed. Friends kept staying for the other side.</p>
+      <p>These days there’s a whole shelf to choose from. Pick a sleeve, bring it to the counter and we’ll give it a spin.</p>
+      <button class="pill listen" data-radio><svg><use href="#sound"/></svg><span>Tune in to Cherry FM</span></button>
+    </div>
+  </section>
+  <section class="visit section" id="visit">
+    <div class="label"><svg><use href="#star"/></svg> Visit</div>
+    <div class="visit-info">
+      <h2>Drop in<span>.</span></h2>
+      <div><h3>Cherry FM</h3><p>Lane 6, Koregaon Park<br>Pune, Maharashtra</p></div>
+      <div><h3>Opening hours</h3><p>Every day<br>9 am – 10 pm IST</p></div>
+      <a class="pill" href="#menu">View menu <svg><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+</main>
+<div class="check" aria-hidden="true"></div>
+<footer>
+  <a href="#top" aria-label="Back to the top"><img src="assets/logo.webp" alt="Cherry FM" width="332" height="63"></a>
+  <p>A fictional café by Vaishnavi Kamthe. All orders are simulated.</p>
+  <a href="#top">Back to top <svg><use href="#up"/></svg></a>
+</footer>
+<aside class="player" id="player" hidden aria-label="Cherry FM radio player">
+  <div class="mini-disc"></div>
+  <div class="now"><small>Cherry FM</small><strong id="track" aria-live="polite"></strong></div>
+  <button id="prev" aria-label="Previous track"><svg><use href="#next"/></svg></button>
+  <button data-radio aria-label="Pause radio"><svg><use href="#pause"/></svg></button>
+  <button id="nextTrack" aria-label="Next track"><svg><use href="#next"/></svg></button>
+</aside>
+<dialog id="sheet" aria-labelledby="panelTitle">
+  <div class="sheet-top">
+    <h2 id="panelTitle"></h2>
+    <button class="round" aria-label="Close" data-action="close"><svg><use href="#close"/></svg></button>
+  </div>
+  <div class="content" id="content"></div>
+  <div class="sheet-bottom" id="bottom"></div>
+</dialog>
+<div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>
