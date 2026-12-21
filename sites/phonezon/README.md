@@ -10,20 +10,12 @@
 
 A storefront for a fictional Y2K flip phone. The 3D model doubles as a playable demo. Flip it open at 2:17 AM in Tokyo and an unknown caller needs a ride. Your replies lead to one of four endings.
 
+**[Open Phonezon in browser](https://vaishnavi-ctrl-jpg.github.io/CONCEPT-SITES/sites/phonezon/)**
+
 <p>
-  <a href="preview/desktop.png"><img width="76%" src="preview/desktop.png" alt="Candy Pink storefront on desktop with the phone, finish selector, and shopping controls"></a>
-  <a href="preview/mobile.png"><img width="22%" src="preview/mobile.png" alt="Lilac Frost storefront on mobile with the matching purple glow"></a>
+  <a href="https://vaishnavi-ctrl-jpg.github.io/CONCEPT-SITES/sites/phonezon/"><img width="76%" src="preview/desktop.png" alt="Candy Pink storefront on desktop with the phone, finish selector, and shopping controls"></a>
+  <a href="https://vaishnavi-ctrl-jpg.github.io/CONCEPT-SITES/sites/phonezon/"><img width="22%" src="preview/mobile.png" alt="Lilac Frost storefront on mobile with the matching purple glow"></a>
 </p>
-
-## Run the storefront
-
-From the repository root, start a local server with Python 3.
-
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
-
-Open [Phonezon](http://127.0.0.1:8000/sites/phonezon/) in a browser. The site loads its scripts, fonts, and artwork locally. For static hosting, use this folder as the site root and keep `assets/` and `handset/` beside `index.html`.
 
 ## Try it
 

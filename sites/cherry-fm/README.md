@@ -9,20 +9,14 @@
 
 Cherry FM is a fictional vinyl café in Pune. Visitors can put a record on, customize a Cherry Cloud latte and choose a pickup time while the music plays.
 
+**[Open Cherry FM in browser](https://vaishnavi-ctrl-jpg.github.io/CONCEPT-SITES/sites/cherry-fm/)**
+
 <p>
-  <a href="preview/desktop.webp"><img width="76%" src="preview/desktop.webp" alt="Cherry FM with its pink and red lettering, the signature iced latte and a vinyl record"></a>
-  <a href="preview/mobile.webp"><img width="22%" src="preview/mobile.webp" alt="Cherry FM with the headline, menu button and latte stacked on a phone"></a>
+  <a href="https://vaishnavi-ctrl-jpg.github.io/CONCEPT-SITES/sites/cherry-fm/"><img width="76%" src="preview/desktop.webp" alt="Cherry FM with its pink and red lettering, the signature iced latte and a vinyl record"></a>
+  <a href="https://vaishnavi-ctrl-jpg.github.io/CONCEPT-SITES/sites/cherry-fm/"><img width="22%" src="preview/mobile.webp" alt="Cherry FM with the headline, menu button and latte stacked on a phone"></a>
 </p>
 
 ## Try it
-
-Run this command from the repository root with Python 3.
-
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
-
-Open [Cherry FM](http://127.0.0.1:8000/sites/cherry-fm/). To host it separately, serve this folder with `index.html` as the entry point. The fonts, photos and scripts are local.
 
 - **Play a record.** Tap the vinyl or the waveform in the header to start the radio. Use the floating player to switch between *Cherry Crush*, *Sugar, Twice* and *Closing Time*. The browser synthesizes all three loops on demand.
 - **Order the signature drink.** Tap the glass, select a size and milk, then change the quantity. The total updates with your choices.
